@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "atlasclient",
+  "version": "${version}",
+  "name": "Atlas Client",
+  "description": "Blue-themed client menu GUI. Press Right Shift in-game to open. A clean shell with no modules.",
+  "authors": [
+    "Atlas"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.atlasclient.AtlasClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
